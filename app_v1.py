@@ -28,7 +28,7 @@ try:
     GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 except (FileNotFoundError, KeyError):
     # Fallback for local development if secrets.toml doesn't exist
-    GEMINI_API_KEY = "AIzaSyDkcniQhdsN5SKeSPxpesVgDqNON0HBLSk" # IMPORTANT: Replace with your actual key or use secrets
+    GEMINI_API_KEY = "your_actual_api_key" # IMPORTANT: Replace with your actual key or use secrets
 
 # Configure CrewAI LLM for Gemini
 # Using a more standard way to initialize the LLM for CrewAI
@@ -311,4 +311,5 @@ else:
                 st.error(f"Could not read file: {e}")
 
 st.caption("---")
+
 st.caption("Built with ❤️ using CrewAI")
